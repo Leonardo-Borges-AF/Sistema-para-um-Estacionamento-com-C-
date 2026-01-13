@@ -1,0 +1,14 @@
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\bin\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.exe
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\bin\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.deps.json
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\bin\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.runtimeconfig.json
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\bin\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\bin\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.pdb
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.AssemblyInfoInputs.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.AssemblyInfo.cs
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.csproj.CoreCompileInputs.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\refint\Sistema-para-um-Estacionamento-com-C-.dll
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.pdb
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\Sistema-para-um-Estacionamento-com-C-.genruntimeconfig.cache
+C:\Users\leobo\OneDrive\Área de Trabalho\Sistema-para-um-Estacionamento-com-C-\obj\Debug\net10.0\ref\Sistema-para-um-Estacionamento-com-C-.dll
